@@ -73,12 +73,34 @@ const sarthak = {
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,java,rust,js,html,css,react,nodejs,mysql,postgres,azure,docker,jenkins,maven,git,github,gitlab,linux,bash,vscode&perline=11" alt="Tech Stack Icons" />
+  <a href="https://en.cppreference.com/w/c" target="_blank" title="C"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" title="C" /></a>&nbsp;
+  <a href="https://isocpp.org/" target="_blank" title="C++"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++" /></a>&nbsp;
+  <a href="https://www.python.org/" target="_blank" title="Python"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" /></a>&nbsp;
+  <a href="https://dev.java/" target="_blank" title="Java"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java" /></a>&nbsp;
+  <a href="https://www.rust-lang.org/" target="_blank" title="Rust"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" title="HTML5" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" title="CSS3" /></a>&nbsp;
+  <a href="https://react.dev/" target="_blank" title="React"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" /></a>&nbsp;
+  <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" /></a>&nbsp;
+  <a href="https://www.mysql.com/" target="_blank" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" /></a>
+  <br /><br />
+  <a href="https://www.postgresql.org/" target="_blank" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>&nbsp;
+  <a href="https://azure.microsoft.com/" target="_blank" title="Microsoft Azure"><img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Microsoft Azure" title="Microsoft Azure" /></a>&nbsp;
+  <a href="https://www.docker.com/" target="_blank" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" /></a>&nbsp;
+  <a href="https://www.jenkins.io/" target="_blank" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="48" height="48" alt="Jenkins" title="Jenkins" /></a>&nbsp;
+  <a href="https://maven.apache.org/" target="_blank" title="Apache Maven"><img src="https://skillicons.dev/icons?i=maven" width="48" height="48" alt="Apache Maven" title="Apache Maven" /></a>&nbsp;
+  <a href="https://git-scm.com/" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" /></a>&nbsp;
+  <a href="https://github.com/Asuna647" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" /></a>&nbsp;
+  <a href="https://about.gitlab.com/" target="_blank" title="GitLab"><img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" title="GitLab" /></a>&nbsp;
+  <a href="https://www.kernel.org/" target="_blank" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux" /></a>&nbsp;
+  <a href="https://www.gnu.org/software/bash/" target="_blank" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" title="Bash" /></a>&nbsp;
+  <a href="https://code.visualstudio.com/" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" />&nbsp;
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <a href="https://tomcat.apache.org/" target="_blank" title="Apache Tomcat"><img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" title="Apache Tomcat" /></a>&nbsp;
+  <a href="https://github.com/features/actions" target="_blank" title="GitHub Actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" title="GitHub Actions" /></a>
 </p>
 
 <br />
@@ -94,17 +116,27 @@ const sarthak = {
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
+  <a href="https://github.com/Asuna647">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asuna647&theme=tokyonight" width="100%" alt="GitHub Profile Details" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Top Languages by Repo" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Commits by Hour (IST)" />
+  <a href="https://github.com/Asuna647?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Repo" />
+  </a>
+  <a href="https://github.com/Asuna647">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Asuna647&theme=tokyonight&utcOffset=5.5" width="49%" alt="Commits by Hour (IST)" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Top Languages by Commit" />
+  <a href="https://github.com/Asuna647">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asuna647&theme=tokyonight" width="49%" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/Asuna647?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Commit" />
+  </a>
 </p>
 
 <p align="center">

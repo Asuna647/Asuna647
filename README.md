@@ -108,27 +108,27 @@ const sarthak = {
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Asuna647&color=70a5fd&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Asuna647&color=238636&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Asuna647&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak Stats" />
+  <a href="https://github.com/Asuna647"><img src="https://streak-stats.demolab.com?user=Asuna647&background=0d1117&border=2e343b&stroke=2e343b&ring=40c463&fire=40c463&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&disable_animations=true&border_radius=10" alt="GitHub Streak Stats" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asuna647&theme=tokyonight" width="100%" alt="GitHub Profile Details" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asuna647&theme=github_dark" width="100%" alt="GitHub Profile Details" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Repo" /></a><a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Asuna647&theme=tokyonight&utcOffset=5.5" width="49%" alt="Commits by Hour (IST)" /></a>
+  <a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Asuna647&theme=github_dark" width="49%" alt="Top Languages by Repo" /></a><a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Asuna647&theme=github_dark&utcOffset=5.5" width="49%" alt="Commits by Hour (IST)" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asuna647&theme=tokyonight" width="49%" alt="GitHub Stats" /></a><a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Commit" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asuna647&theme=github_dark" width="49%" alt="GitHub Stats" /></a><a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Asuna647&theme=github_dark" width="49%" alt="Top Languages by Commit" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Asuna647&bg_color=1a1b27&color=c0caf5&line=70a5fd&point=bf91f3&area=true&area_color=2f3549&hide_border=true" width="100%" alt="GitHub Contribution Graph" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Asuna647&bg_color=0d1117&color=c9d1d9&line=40c463&point=58a6ff&area=true&area_color=40c463&hide_border=false&border_color=2e343b&radius=10&from=2026-09-15&to=2026-10-16" width="100%" alt="GitHub Contribution Graph" /></a>
 </p>
 
 <br />
@@ -137,7 +137,7 @@ const sarthak = {
 
 <p align="center">
   <a href="https://github.com/Asuna647">
-    <img src="https://github-trophies.vercel.app/?username=Asuna647&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4&margin-w=12&margin-h=12" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=Asuna647&theme=darkhub&no-frame=true&no-bg=true&row=2&column=4&margin-w=12&margin-h=12" alt="GitHub Trophies" />
   </a>
 </p>
 

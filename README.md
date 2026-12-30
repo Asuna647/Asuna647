@@ -116,19 +116,19 @@ const sarthak = {
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src=".github/assets/analytics/profile-details.svg" width="100%" alt="GitHub Profile Details" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asuna647&theme=tokyonight" width="100%" alt="GitHub Profile Details" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647?tab=repositories"><img src=".github/assets/analytics/repos-per-language.svg" width="49.5%" alt="Top Languages by Repo" /></a><a href="https://github.com/Asuna647"><img src=".github/assets/analytics/commits-by-hour.svg" width="49.5%" alt="Commits by Hour (IST)" /></a>
+  <a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Repo" /></a><a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Asuna647&theme=tokyonight&utcOffset=5.5" width="49%" alt="Commits by Hour (IST)" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src=".github/assets/analytics/stats.svg" width="49.5%" alt="GitHub Stats" /></a><a href="https://github.com/Asuna647?tab=repositories"><img src=".github/assets/analytics/commits-per-language.svg" width="49.5%" alt="Top Languages by Commit" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asuna647&theme=tokyonight" width="49%" alt="GitHub Stats" /></a><a href="https://github.com/Asuna647?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Asuna647&theme=tokyonight" width="49%" alt="Top Languages by Commit" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asuna647"><img src=".github/assets/analytics/contribution-graph.svg" width="100%" alt="Contribution Activity Graph" /></a>
+  <a href="https://github.com/Asuna647"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Asuna647&bg_color=1a1b27&color=c0caf5&line=70a5fd&point=bf91f3&area=true&area_color=2f3549&hide_border=true" width="100%" alt="GitHub Contribution Graph" /></a>
 </p>
 
 <br />

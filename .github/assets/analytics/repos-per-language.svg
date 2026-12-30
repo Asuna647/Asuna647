@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" fill="none">
+  <defs>
+    <linearGradient id="rl_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1e2e"/>
+      <stop offset="55%" stop-color="#171825"/>
+      <stop offset="100%" stop-color="#12131c"/>
+    </linearGradient>
+    <linearGradient id="rl_sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.20"/>
+    </linearGradient>
+    <radialGradient id="rl_glowA" cx="0.12" cy="0.08" r="0.65">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rl_glowB" cx="0.88" cy="0.92" r="0.65">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="rl_shadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#05060b" flood-opacity="0.55"/>
+    </filter>
+    <filter id="rl_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="rl_softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="rl_clip">
+      <rect x="1" y="1" width="418" height="230" rx="13"/>
+    </clipPath>
+    
+  </defs>
+  
+  <g clip-path="url(#rl_clip)">
+    <rect x="0" y="0" width="420" height="232" fill="url(#rl_bg)"/>
+    <rect x="0" y="0" width="420" height="232" fill="url(#rl_glowA)"/>
+    <rect x="0" y="0" width="420" height="232" fill="url(#rl_glowB)"/>
+    <rect x="24" y="0.5" width="372" height="1.5" fill="url(#rl_sheen)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="418.5" height="230.5" rx="13.5" fill="none" stroke="#2f3549" stroke-width="1.25"/>
+  <text x="26" y="40" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#70a5fd">Top Languages by Repo</text>
+  <text x="26" y="57" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#787c99">PRIMARY LANGUAGE · CODE REPOS</text>
+
+  <!-- Legend -->
+  <rect x="26" y="74" width="11" height="11" rx="3.5" fill="#4b8bbe" filter="url(#rl_glow)"/>
+  <text x="45" y="84" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#c0caf5">Python</text>
+  <text x="196" y="84" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#787c99">4 · <tspan fill="#4b8bbe" font-weight="700">50%</tspan></text><rect x="26" y="100" width="11" height="11" rx="3.5" fill="#e0af68" filter="url(#rl_glow)"/>
+  <text x="45" y="110" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#c0caf5">Java</text>
+  <text x="196" y="110" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#787c99">3 · <tspan fill="#e0af68" font-weight="700">38%</tspan></text><rect x="26" y="126" width="11" height="11" rx="3.5" fill="#f7df1e" filter="url(#rl_glow)"/>
+  <text x="45" y="136" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#c0caf5">JavaScript</text>
+  <text x="196" y="136" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#787c99">1 · <tspan fill="#f7df1e" font-weight="700">12%</tspan></text>
+
+  <!-- Layered Donut with drop shadow & inner depth ring -->
+  <g filter="url(#rl_shadow)">
+    <circle cx="304" cy="128" r="60" fill="none" stroke="#232638" stroke-width="25"/>
+    <path d="M 305.65,68.02 A 60.00,60.00 0 0 1 305.65,187.98" fill="none" stroke="#4b8bbe" stroke-width="21" stroke-linecap="butt" stroke-opacity="0.35" filter="url(#rl_glow)"/><path d="M 305.65,68.02 A 60.00,60.00 0 0 1 305.65,187.98" fill="none" stroke="#4b8bbe" stroke-width="21" stroke-linecap="butt"/><path d="M 305.81,62.14 A 65.88,65.88 0 0 1 305.81,193.86" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><path d="M 302.35,187.98 A 60.00,60.00 0 0 1 260.42,86.76" fill="none" stroke="#e0af68" stroke-width="21" stroke-linecap="butt" stroke-opacity="0.35" filter="url(#rl_glow)"/><path d="M 302.35,187.98 A 60.00,60.00 0 0 1 260.42,86.76" fill="none" stroke="#e0af68" stroke-width="21" stroke-linecap="butt"/><path d="M 302.19,193.86 A 65.88,65.88 0 0 1 256.15,82.71" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><path d="M 262.76,84.42 A 60.00,60.00 0 0 1 302.35,68.02" fill="none" stroke="#f7df1e" stroke-width="21" stroke-linecap="butt" stroke-opacity="0.35" filter="url(#rl_glow)"/><path d="M 262.76,84.42 A 60.00,60.00 0 0 1 302.35,68.02" fill="none" stroke="#f7df1e" stroke-width="21" stroke-linecap="butt"/><path d="M 258.71,80.15 A 65.88,65.88 0 0 1 302.19,62.14" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  </g>
+  <circle cx="304" cy="128" r="45.5" fill="#141520" stroke="#2f3549" stroke-width="1"/>
+  <text x="304" y="130" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="24" font-weight="800" fill="#c0caf5">8</text>
+  <text x="304" y="146" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" letter-spacing="1.2" fill="#787c99">REPOS</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" fill="none">
+  <defs>
+    <linearGradient id="st_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1e2e"/>
+      <stop offset="55%" stop-color="#171825"/>
+      <stop offset="100%" stop-color="#12131c"/>
+    </linearGradient>
+    <linearGradient id="st_sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.20"/>
+    </linearGradient>
+    <radialGradient id="st_glowA" cx="0.12" cy="0.08" r="0.65">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="st_glowB" cx="0.88" cy="0.92" r="0.65">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="st_shadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#05060b" flood-opacity="0.55"/>
+    </filter>
+    <filter id="st_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="st_softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="st_clip">
+      <rect x="1" y="1" width="418" height="230" rx="13"/>
+    </clipPath>
+    
+    <linearGradient id="st_ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#70a5fd"/>
+      <stop offset="50%" stop-color="#bf91f3"/>
+      <stop offset="100%" stop-color="#38bdae"/>
+    </linearGradient>
+  </defs>
+  
+  <g clip-path="url(#st_clip)">
+    <rect x="0" y="0" width="420" height="232" fill="url(#st_bg)"/>
+    <rect x="0" y="0" width="420" height="232" fill="url(#st_glowA)"/>
+    <rect x="0" y="0" width="420" height="232" fill="url(#st_glowB)"/>
+    <rect x="24" y="0.5" width="372" height="1.5" fill="url(#st_sheen)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="418.5" height="230.5" rx="13.5" fill="none" stroke="#2f3549" stroke-width="1.25"/>
+  <text x="26" y="40" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#70a5fd">GitHub Stats</text>
+  <rect x="26" y="48" width="44" height="2.5" rx="1.2" fill="url(#st_ring)"/>
+
+  <g transform="translate(26,64)">
+      <rect width="20" height="20" rx="5" fill="#e0af68" fill-opacity="0.14"/>
+      <svg x="3" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e0af68" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l7.1-1.01z"/>
+      </svg>
+    </g>
+    <text x="56" y="79" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c0caf5">Total Stars:</text>
+    <text x="218" y="79" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#e0af68">6</text><g transform="translate(26,95)">
+      <rect width="20" height="20" rx="5" fill="#70a5fd" fill-opacity="0.14"/>
+      <svg x="3" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#70a5fd" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 12h6M16 12h6"/>
+      </svg>
+    </g>
+    <text x="56" y="110" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c0caf5">Total Commits:</text>
+    <text x="218" y="110" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#70a5fd">29</text><g transform="translate(26,126)">
+      <rect width="20" height="20" rx="5" fill="#bf91f3" fill-opacity="0.14"/>
+      <svg x="3" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#bf91f3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"/>
+      </svg>
+    </g>
+    <text x="56" y="141" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c0caf5">Total PRs:</text>
+    <text x="218" y="141" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#bf91f3">0</text><g transform="translate(26,157)">
+      <rect width="20" height="20" rx="5" fill="#38bdae" fill-opacity="0.14"/>
+      <svg x="3" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdae" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 8v4M12 16h.01"/>
+      </svg>
+    </g>
+    <text x="56" y="172" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c0caf5">Total Issues:</text>
+    <text x="218" y="172" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#38bdae">0</text><g transform="translate(26,188)">
+      <rect width="20" height="20" rx="5" fill="#f7768e" fill-opacity="0.14"/>
+      <svg x="3" y="3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f7768e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/>
+      </svg>
+    </g>
+    <text x="56" y="203" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c0caf5">Contributed to:</text>
+    <text x="218" y="203" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#f7768e">9</text>
+
+  <!-- Layered glowing GitHub Octocat emblem -->
+  <g transform="translate(322,126)" filter="url(#st_shadow)">
+    <circle r="60" fill="url(#st_ring)" fill-opacity="0.09"/>
+    <circle r="53" fill="none" stroke="url(#st_ring)" stroke-width="1.5" stroke-opacity="0.55" stroke-dasharray="6 4"/>
+    <circle r="44" fill="url(#st_ring)" fill-opacity="0.18" filter="url(#st_glow)"/>
+    <svg x="-34" y="-34" width="68" height="68" viewBox="0 0 24 24" fill="#bf91f3">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+    </svg>
+  </g>
+</svg>
